@@ -1,0 +1,327 @@
+@import "./AdminDashboard.css";
+
+.claims-page .sidebar li.active {
+  border-color: #cbdff7;
+  background: #f8fbff;
+  color: #175cd3;
+}
+
+.claims-content {
+  flex: 1;
+  min-width: 0;
+  padding: 34px;
+  box-sizing: border-box;
+}
+
+.claims-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.claims-header h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.page-kicker {
+  margin: 0 0 8px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.claims-header p:last-child {
+  margin: 10px 0 0;
+  color: #5b6b82;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.claims-header button {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #175cd3;
+  color: #ffffff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2);
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.claims-header button:hover {
+  background: #0f60c4;
+  box-shadow: 0 16px 28px rgba(37, 99, 235, 0.26);
+  transform: translateY(-1px);
+}
+
+.claims-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.claims-summary div,
+.claims-table-section {
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.1);
+}
+
+.claims-summary div {
+  padding: 18px 20px;
+}
+
+.claims-summary span {
+  display: block;
+  color: #5b6b82;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.claims-summary strong {
+  display: block;
+  margin-top: 10px;
+  color: #0f172a;
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.claims-table-section {
+  padding: 24px;
+}
+
+.claims-table-section h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.claims-table-section .section-subtitle {
+  margin: 10px 0 0;
+  color: #5b6b82;
+  font-size: 15px;
+}
+
+.claims-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+.claims-table {
+  width: 100%;
+  min-width: 980px;
+  border-collapse: collapse;
+}
+
+.claims-table th,
+.claims-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e8f0fb;
+  font-size: 14px;
+}
+
+.claims-table th {
+  color: #5b6b82;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.claims-table td {
+  color: #102033;
+}
+
+.claims-table td strong {
+  display: block;
+  color: #102033;
+  font-size: 15px;
+}
+
+.claims-table td span {
+  display: block;
+  margin-top: 4px;
+  color: #6b7d92;
+  font-size: 13px;
+  max-width: 220px;
+  line-height: 1.4;
+}
+
+.claim-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.claim-status.pending {
+  background: #fff7e6;
+  color: #b54708;
+}
+
+.claim-status.approved {
+  background: #ecfdf3;
+  color: #027a48;
+}
+
+.claim-status.rejected {
+  background: #fef3f2;
+  color: #b42318;
+}
+
+.claim-status.fraud {
+  background: #fef3f2;
+  color: #b42318;
+}
+
+.fraud-check-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #175cd3;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.fraud-check-link:hover {
+  border-color: #93c5fd;
+  background: #dbeafe;
+  color: #0f60c4;
+}
+
+.claims-message {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fff7f7;
+  color: #b42318;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.claims-empty {
+  padding: 26px 12px;
+  color: #5b6b82;
+  text-align: center;
+}
+
+.fraud-check-content {
+  flex: 1;
+  min-width: 0;
+  padding: 34px;
+  box-sizing: border-box;
+}
+
+.fraud-check-card {
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.1);
+  padding: 24px;
+}
+
+.fraud-check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.fraud-check-grid div {
+  padding: 14px 16px;
+  border: 1px solid #e8f0fb;
+  border-radius: 8px;
+  background: #f8fbff;
+}
+
+.fraud-check-grid span {
+  display: block;
+  color: #5b6b82;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fraud-check-grid strong {
+  display: block;
+  margin-top: 6px;
+  color: #0f172a;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+  color: #175cd3;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.back-link:hover {
+  color: #0f60c4;
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .claims-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .claims-content,
+  .fraud-check-content {
+    padding: 24px 18px;
+  }
+
+  .claims-header {
+    display: grid;
+  }
+
+  .claims-header button {
+    width: 100%;
+  }
+
+  .claims-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .fraud-check-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,302 @@
+@import "./AdminDashboard.css";
+
+.insurance-page .sidebar li.active {
+  border-color: #cbdff7;
+  background: #f8fbff;
+  color: #175cd3;
+}
+
+.insurance-content {
+  flex: 1;
+  min-width: 0;
+  padding: 34px;
+  box-sizing: border-box;
+}
+
+.insurance-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.page-kicker {
+  margin: 0 0 8px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.insurance-header h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 32px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.insurance-header p:last-child,
+.section-title p {
+  margin: 10px 0 0;
+  color: #5b6b82;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.insurance-header button,
+.plan-form button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: #175cd3;
+  color: #ffffff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.2);
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.insurance-header button {
+  padding: 0 18px;
+}
+
+.insurance-header button:hover,
+.plan-form button:hover {
+  background: #0f60c4;
+  box-shadow: 0 16px 28px rgba(37, 99, 235, 0.26);
+  transform: translateY(-1px);
+}
+
+.plan-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.plan-summary div,
+.plan-form,
+.plans-table-section {
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.1);
+}
+
+.plan-summary div {
+  padding: 18px 20px;
+}
+
+.plan-summary span {
+  display: block;
+  color: #5b6b82;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.plan-summary strong {
+  display: block;
+  margin-top: 10px;
+  color: #0f172a;
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.plan-workspace {
+  display: grid;
+  grid-template-columns: minmax(320px, 430px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.plan-form,
+.plans-table-section {
+  padding: 24px;
+}
+
+.section-title h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 8px;
+  color: #24364b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  width: 100%;
+  border: 1px solid #cbdff7;
+  border-radius: 8px;
+  background: #f8fbff;
+  color: #102033;
+  font: inherit;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.form-grid input,
+.form-grid select {
+  min-height: 44px;
+  padding: 0 12px;
+}
+
+.form-grid textarea {
+  min-height: 104px;
+  padding: 12px;
+  resize: vertical;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.13);
+}
+
+.full-field {
+  grid-column: 1 / -1;
+}
+
+.form-message {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border: 1px solid #cbdff7;
+  border-radius: 8px;
+  background: #f8fbff;
+  color: #175cd3;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.plan-form button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.plan-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.68;
+  transform: none;
+}
+
+.plans-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+.plans-table {
+  min-width: 760px;
+  margin-top: 0;
+}
+
+.plans-table td strong {
+  display: block;
+  color: #102033;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.plans-table td span {
+  display: block;
+  max-width: 280px;
+  margin-top: 5px;
+  color: #6b7d92;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.delete-plan-button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fff7f7;
+  color: #b42318;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.delete-plan-button:hover {
+  border-color: #fca5a5;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.delete-plan-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.empty-state {
+  padding: 26px 12px;
+  color: #5b6b82;
+  text-align: center;
+}
+
+@media (max-width: 1120px) {
+  .plan-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .insurance-content {
+    padding: 24px 18px;
+  }
+
+  .insurance-header {
+    display: grid;
+  }
+
+  .insurance-header h1 {
+    font-size: 28px;
+  }
+
+  .insurance-header button {
+    width: 100%;
+  }
+
+  .plan-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-form,
+  .plans-table-section {
+    padding: 20px;
+  }
+}
